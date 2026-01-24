@@ -31,6 +31,7 @@ export default function Header() {
           {/* DESKTOP NAV */}
           <nav className="hidden md:flex gap-12 text-sm text-white/70">
             {["Features", "Pricing", "Testimonials"].map((item) => (
+              
               <Link
                 key={item}
                 href={`/${item.toLowerCase()}`}
@@ -39,6 +40,7 @@ export default function Header() {
                 <span className="transition group-hover:text-cyan-300">
                   {item}
                 </span>
+
 
                 {/* LUXURY GLOW UNDERLINE */}
                 <span className="absolute -bottom-2 left-1/2 h-0.5 w-0 -translate-x-1/2 bg-linear-to-r from-cyan-400 to-purple-500 transition-all duration-500 group-hover:w-full group-hover:shadow-[0_0_12px_rgba(0,255,255,0.9)]" />

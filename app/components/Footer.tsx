@@ -102,7 +102,7 @@ export default function Footer() {
 
         {/* bottom */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-white/40">
-          <p>© {new Date().getFullYear()} Midnight AI. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Nexa AI. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="#" className="hover:text-cyan-300 transition">Privacy</Link>
             <Link href="#" className="hover:text-cyan-300 transition">Terms</Link>
