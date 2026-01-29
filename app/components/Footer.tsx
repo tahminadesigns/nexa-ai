@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { NAV_LINKS } from "@/app/lib/navigation";
 
 export default function Footer() {
   const [stars, setStars] = useState<number[]>([]);
@@ -32,12 +33,11 @@ export default function Footer() {
       </div>
 
       <div className="mx-auto max-w-7xl rounded-3xl bg-white/3 backdrop-blur-2xl border border-white/10 px-8 py-16">
-        {/* grid */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-14">
           {/* brand */}
           <div className="md:col-span-2">
             <h3 className="text-2xl font-semibold bg-linear-to-r from-cyan-300 via-white to-purple-400 bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(56,189,248,0.6)]">
-              Midnight AI
+              Nexa AI
             </h3>
 
             <p className="mt-4 max-w-md text-white/50">
@@ -45,54 +45,54 @@ export default function Footer() {
               military-grade security, and diamond-grade design.
             </p>
 
-            {/* ✉️ Newsletter */}
+            {/* newsletter */}
             <div className="mt-8 flex w-full max-w-md gap-3">
               <input
                 type="email"
                 placeholder="Enter your email"
-                className="
-                  w-full rounded-full px-5 py-3
-                  bg-white/5
-                  border border-white/10
-                  text-white placeholder:text-white/40
-                  backdrop-blur-xl
-                  focus:outline-none focus:border-cyan-400/60
-                "
+                className="w-full rounded-full px-5 py-3 bg-white/5 border border-white/10 text-white placeholder:text-white/40 backdrop-blur-xl focus:outline-none focus:border-cyan-400/60"
               />
-              <button
-                className="
-                  shrink-0 rounded-full px-6
-                  bg-linear-to-r from-cyan-400 to-purple-500
-                  text-black font-medium
-                  shadow-[0_0_30px_rgba(56,189,248,0.6)]
-                  hover:scale-105 transition
-                "
-              >
+              <button className="shrink-0 rounded-full px-6 bg-linear-to-r from-cyan-400 to-purple-500 text-black font-medium shadow-[0_0_30px_rgba(56,189,248,0.6)] hover:scale-105 transition">
                 Join
               </button>
             </div>
           </div>
 
-          {/* links */}
+          {/* product */}
           <div>
             <p className="mb-4 text-sm font-medium text-white/70">
               Product
             </p>
             <ul className="space-y-3 text-white/50">
-              <li><Link href="#" className="hover:text-cyan-300 transition">Features</Link></li>
-              <li><Link href="#" className="hover:text-cyan-300 transition">Pricing</Link></li>
-              <li><Link href="#" className="hover:text-cyan-300 transition">Security</Link></li>
+              {NAV_LINKS.product.map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="hover:text-cyan-300 transition"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
+          {/* company */}
           <div>
             <p className="mb-4 text-sm font-medium text-white/70">
               Company
             </p>
             <ul className="space-y-3 text-white/50">
-              <li><Link href="#" className="hover:text-purple-300 transition">About</Link></li>
-              <li><Link href="#" className="hover:text-purple-300 transition">Careers</Link></li>
-              <li><Link href="#" className="hover:text-purple-300 transition">Contact</Link></li>
+              {NAV_LINKS.company.map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="hover:text-purple-300 transition"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
@@ -104,8 +104,15 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-white/40">
           <p>© {new Date().getFullYear()} Nexa AI. All rights reserved.</p>
           <div className="flex gap-6">
-            <Link href="#" className="hover:text-cyan-300 transition">Privacy</Link>
-            <Link href="#" className="hover:text-cyan-300 transition">Terms</Link>
+            {NAV_LINKS.legal.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="hover:text-cyan-300 transition"
+              >
+                {item.label}
+              </Link>
+            ))}
           </div>
         </div>
       </div>

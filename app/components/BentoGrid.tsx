@@ -47,6 +47,7 @@ export default function BentoGrid() {
               animate-pulse
               group-hover:scale-105
               transition
+              w-auto h-auto
             "
           />
         </div>
@@ -84,6 +85,7 @@ export default function BentoGrid() {
               animate-pulse
               group-hover:scale-105
               transition
+              w-auto h-auto
             "
           />
         </div>
@@ -121,6 +123,7 @@ export default function BentoGrid() {
               animate-pulse
               group-hover:scale-105
               transition
+              w-auto h-auto
             "
           />
         </div>

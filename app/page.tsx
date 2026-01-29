@@ -8,12 +8,11 @@ import Stats from "./components/Stats";
 export default function Home() {
   return (
     <>
-      <Header />
-      <Hero />
-      <TrustedBy />
-     
-<BentoGrid />
-<Stats />
+      <Header/>
+     <Hero/>
+      <TrustedBy/>
+<BentoGrid/>
+<Stats/>
     </>
   );
 }

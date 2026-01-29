@@ -21,7 +21,9 @@ export default function Header() {
               alt="NexaAI"
               width={82}
               height={82}
-              className="drop-shadow-[0_0_14px_rgba(0,255,255,0.7)] transition group-hover:scale-110"
+            
+              className="w-auto h-auto drop-shadow-[0_0_14px_rgba(0,255,255,0.7)] transition group-hover:scale-110"
+loading="eager"
             />
             <span className="text-xl font-semibold tracking-wide bg-linear-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
               NexaAI
