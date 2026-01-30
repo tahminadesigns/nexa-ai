@@ -1,4 +1,8 @@
 # ✨ NexaAI — Luxury AI SaaS Frontend
+## 🌐 Live Demo
+
+🚀 NexaAI is live on Vercel  
+👉 https://nexa-ai-kappa.vercel.app/
 
 A **premium, luxury‑grade AI SaaS website** designed and developed with a strong focus on **cinematic UI, modern motion design, and real‑world SaaS structure**. This project reflects a high‑end brand aesthetic suitable for **AI startups, tech founders, and professional client delivery**.
 
